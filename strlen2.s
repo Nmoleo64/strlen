@@ -2,7 +2,6 @@
 # This is my own reimplementation of C's strlen() function, my first project in learning x86_64 assembly
 
 .intel_syntax noprefix          # Switch to Intel syntax
-.text
 .globl strlen2                  # make the strlen2 symbol visible to the linker
 .type  strlen2, @function       # mark the strlen2 symbol as a function
 
