@@ -1,3 +1,5 @@
+// C code used to test the strlen2 function
+
 #include <stdio.h>
 #include "strlen2.h"
 
